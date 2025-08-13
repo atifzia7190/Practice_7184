@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday — Surprise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div class="center-screen" id="startScreen">
+    <h2 style="font-family:Pacifico, cursive;color: #ffdff5;margin:0 0 12px 0">A little surprise for Saumya ✨</h2>
+    <button class="start-btn" id="startBtn">🎁 Click to Start</button>
+    <small style="color:rgba(255,255,255,.6);margin-top:10px">Tap the button — then enjoy 🎉</small>
+  </div>
+
+  <!-- STAGE -->
+  <div class="stage" id="stage">
+    <div class="cake-wrap">
+      <div class="cake" id="cake">
+        <div class="plate" aria-hidden="true"></div>
+
+        <div class="layer layer-bottom" style="height:34%;"></div>
+        <div class="layer layer-middle" style="height:34%;"></div>
+        <div class="layer layer-top" style="height:34%;"></div>
+
+        <div class="candles" id="candles">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+        </div>
+
+        <div class="cake-glow" aria-hidden="true"></div>
+
+        <!-- Knife for cut animation -->
+        <div class="knife" id="knife" aria-hidden="true"></div>
+        <!-- Slice piece that lifts out after cut -->
+        <div class="slice-piece" id="slicePiece" aria-hidden="true"></div>
+      </div>
+
+      <div class="heading" id="heading">🎉 Happy Birthday, 𝘚𝘢𝘶𝘮𝘺𝘢 𝘙𝘢𝘫𝘱𝘶𝘳𝘰𝘩𝘪𝘵 🎉</div>
+      <div class="message-box" id="messageBox" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- sounds (place Pop.mp3 and music.mp3 in the same folder) -->
+  <audio id="popSound" src="Pop.mp3" preload="auto"></audio>
+  <audio id="bgm" src="music.mp3" preload="auto" loop></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
